@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shamim Rahman - Premium Developer Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body data-theme="light">
+    <!-- Added loading overlay -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Added particle canvas -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <!-- Updated logo to use dynamic name -->
+            <a href="#home" class="logo gradient-text"></a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <!-- Added theme toggle button -->
+            <button class="theme-toggle" id="themeToggle">
+                <i class="fas fa-sun"></i>
+            </button>
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content floating">
+            <!-- Updated hero content to be dynamic -->
+            <h1></h1>
+            <p class="subtitle">Full Stack Developer passionate about creating amazing web experiences with cutting-edge technology</p>
+            <div class="cta-buttons">
+                <a href="#projects" class="btn btn-primary pulse">View My Work</a>
+                <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <h2 class="section-title gradient-text">About Me</h2>
+        <div class="about-content">
+            <!-- Added profile image container for GitHub avatar -->
+            <div class="about-image floating">
+                <div class="profile-image">
+                    <img src="public/professional-developer-headshot.png" alt="Profile Picture" class="profile-img">
+                </div>
+            </div>
+            <div class="about-text">
+                <h3>Hello! I'm a passionate developer</h3>
+                <p>I'm a full-stack developer with a passion for creating beautiful, functional, and user-centered digital experiences. With expertise in modern web technologies, I enjoy turning complex problems into simple, beautiful designs.</p>
+                <p>My journey in web development started 3 years ago, and since then, I've been constantly learning and growing. I love working with cutting-edge technologies and am always excited to take on new challenges.</p>
+                <p>When I'm not coding, you can find me exploring new technologies, contributing to open-source projects, or sharing my knowledge with the developer community.</p>
+                
+                <!-- Added stats grid for GitHub statistics -->
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <h3>50+</h3>
+                        <p>Projects</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>100+</h3>
+                        <p>Commits</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>25+</h3>
+                        <p>Followers</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>3+</h3>
+                        <p>Years Experience</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <h2 class="section-title">Skills & Technologies</h2>
+        <div class="skills-grid">
+            <div class="skill-category">
+                <h3><i class="fas fa-code"></i> Frontend Development</h3>
+                <div class="skill-item">
+                    <span>HTML/CSS</span>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="140"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <span>JavaScript/Jquery</span>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="100"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <span>React.js</span>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="70"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <span>Vue.js</span>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="110"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="skill-category">
+                <h3><i class="fas fa-server"></i> Backend Development</h3>
+                <div class="skill-item">
+                    <span>PHP/Laravel</span>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="150"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <span>Python</span>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="100"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-item">
+                    <span>Mysql</span>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="150"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <span>Mariadb</span>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="120"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="skill-category">
+                <h3><i class="fas fa-tools"></i> Tools & Others</h3>
+                <div class="skill-item">
+                    <span>Git/GitHub</span>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="120"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <span>DigitalOcean</span>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="50"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <span>Cpanel</span>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="140"></div>
+                    </div>
+                </div>
+              
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <h2 class="section-title">Featured Projects</h2>
+        <!-- Updated description to mention GitHub integration -->
+        <p class="section-description">Here are some of my recent projects from GitHub. Each project showcases different technologies and problem-solving approaches.</p>
+        <div class="projects-filter">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="web">Web Apps</button>
+            <button class="filter-btn" data-filter="ui">UI/UX</button>
+            <!-- Added backend filter for better categorization -->
+            <button class="filter-btn" data-filter="backend">Backend</button>
+        </div>
+        <div class="projects-grid">
+            <!-- Projects will be loaded dynamically from GitHub API -->
+            <div class="loading-projects">
+                <i class="fas fa-spinner fa-spin"></i>
+                <p>Loading projects from GitHub...</p>
+            </div>
+        </div>
+        <!-- Added load more projects button -->
+        <div class="load-more-container">
+            <button id="loadMoreProjects" class="btn btn-secondary load-more-btn" style="display: none;">
+                <i class="fas fa-plus"></i>
+                <span class="btn-text">Load More Projects</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+        <h2 class="section-title">Work Experience</h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <div class="timeline-date">2023 - Present</div>
+                    <h3 class="timeline-title">Senior Frontend Developer</h3>
+                    <div class="timeline-company">Tech Company Inc.</div>
+                    <p class="timeline-description">Leading frontend development for multiple client projects, mentoring junior developers, and implementing modern web technologies to improve user experience and performance.</p>
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <div class="timeline-date">2022 - 2023</div>
+                    <h3 class="timeline-title">Full Stack Developer</h3>
+                    <div class="timeline-company">Digital Agency</div>
+                    <p class="timeline-description">Developed and maintained web applications using React, Node.js, and various databases. Collaborated with design teams to create pixel-perfect implementations.</p>
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <div class="timeline-date">2021 - 2022</div>
+                    <h3 class="timeline-title">Junior Web Developer</h3>
+                    <div class="timeline-company">Startup Solutions</div>
+                    <p class="timeline-description">Started my professional journey building responsive websites and learning modern development practices. Gained experience in version control, testing, and deployment.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-content">
+            <div class="contact-info">
+                <h3>Let's work together!</h3>
+                <p>I'm always interested in new opportunities and exciting projects. Whether you have a question or just want to say hi, feel free to reach out!</p>
+                
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>shamim520386@gmail.com</span>
+                </div>
+                
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <span>+8801732393949</span>
+                </div>
+                
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Dhaka, Bangladesh</span>
+                </div>
+            </div>
+            
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" required></textarea>
+                </div>
+                
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="social-links">
+            <!-- Updated GitHub link to point to actual profile -->
+            <a href="https://github.com/shamimrpi" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+            <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+            <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+        </div>
+        <!-- Footer text will be updated dynamically -->
+        <p>&copy;  2021 - <span class="current_year"></span>  <span class="user_name"></span>  All rights reserved.</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script>
+    (function() {
+        emailjs.init("v46fJiuX-TthR6U2a"); // Replace with your Public Key
+    })();
+
+    document.getElementById("contactForm").addEventListener("submit", function(e) {
+        e.preventDefault();
+
+        emailjs.sendForm("service_tzej9nc", "template_vks6hfl", this)
+        .then(function() {
+            alert("✅ Message sent successfully!");
+            document.getElementById("contactForm").reset();
+        }, function(error) {
+            alert("❌ Failed to send message: " + JSON.stringify(error));
+        });
+    });
+    </script>
+
+    <script src="script.js"></script>
+   
+</body>
+</html>
